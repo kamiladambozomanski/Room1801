@@ -6,13 +6,7 @@
 
 **24 Week University Project · Unreal Engine 5.4.4**
 
-<p align="center">
-  <img
-    src="https://mis.bizzeducation.com/backend/web/university-logo/1704730059-08c7e66fd0-1704730059.png"
-    alt="University of South Wales"
-    width="240"
-  >
-</p>
+![Image](image.jpg)
 
 <br><br>
 
